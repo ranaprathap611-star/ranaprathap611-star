@@ -1,16 +1,41 @@
-## Hi there 👋
+# 👋 Hey, I'm a Developer!
 
-<!--
-**ranaprathap611-star/ranaprathap611-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 B.Tech Student | Aspiring Full Stack Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a passionate student interested in programming, web development, and building innovative projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💫 About Me
+- 🎓 B.Tech Computer Science Student
+- 💻 Interested in Full Stack Development
+- 🌱 Currently learning Python, JavaScript and Java
+- 🚀 Building real-world projects
+- 🎯 Goal: Become a Professional Software Developer
+
+## 🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- Python
+- Java
+- Git & GitHub
+
+## 📂 Featured Projects
+
+- 🎓 Smart Student Hub
+- 🤖 Smart Campus AI Assistant
+- 🌐 Personal Portfolio Website
+- 🎬 OTT Streaming Website
+
+## 📊 GitHub Goals
+
+- Build more real-world projects
+- Improve coding skills every day
+- Contribute to open-source projects
+- Become a Full Stack Developer
+
+## 🤝 Connect With Me
+
+- GitHub: [My GitHub](https://github.com/)
+  
+⭐ Thanks for visiting my profile!
